@@ -44,12 +44,17 @@
 
 ### Fallos corregidos
 
-- (pendiente de la ronda de QA; no se anota nada como corregido sin prueba)
+- **Error 1 al pulsar Panel desde la pantalla de inicio**: la tarjeta se
+  mostraba también en la cuenta `abuelo`, pero polkit le deniega abrir
+  `abuelo-control`. Ahora la tarjeta Panel solo aparece en la sesión del
+  responsable.
+- **Greeter en “Other…”**: `live-setup` prepara las entradas de AccountsService
+  y LightDM arranca con `Persona mayor` preseleccionada.
 
 ### Artefacto
 
 - **ISO 1.1.0 construida** el 2026-11-22: 1.767.964.672 bytes.
-  SHA256: `937be4559ac62884eb53d021f09781921b36080b56963630d78dc72821c8582b`.
+  SHA256: `31bc816ce988273e03d4d68f8582f9c4612cb0ed8a78ad5c0a51227575d326b7`.
   Pendiente de arranque en VM/hardware y de publicación.
 - Paquete `abuelo-os-core_1.1.0_all.deb`: construido y verificado en WSL
   (contenido y permisos), sin firmar todavía.
