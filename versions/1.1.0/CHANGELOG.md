@@ -48,13 +48,17 @@
   mostraba también en la cuenta `abuelo`, pero polkit le deniega abrir
   `abuelo-control`. Ahora la tarjeta Panel solo aparece en la sesión del
   responsable.
+- **Panel sin abrir en la sesión del responsable**: `panel-launcher` cogía el
+  primer `.Xauthority` de `/home/*` (podía ser el de otra cuenta o uno viejo).
+  Ahora usa `PKEXEC_UID` para tomar el `.Xauthority` y el bus de la sesión que
+  lanzó el panel.
 - **Greeter en “Other…”**: `live-setup` prepara las entradas de AccountsService
   y LightDM arranca con `Persona mayor` preseleccionada.
 
 ### Artefacto
 
 - **ISO 1.1.0 construida** el 2026-11-22: 1.767.964.672 bytes.
-  SHA256: `31bc816ce988273e03d4d68f8582f9c4612cb0ed8a78ad5c0a51227575d326b7`.
+  SHA256: `78b6a7bccbf83574d919e33aad23eca04c5ef6d61aedf21819b71be4460a04de`.
   Pendiente de arranque en VM/hardware y de publicación.
 - Paquete `abuelo-os-core_1.1.0_all.deb`: construido y verificado en WSL
   (contenido y permisos), sin firmar todavía.
